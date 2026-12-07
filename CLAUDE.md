@@ -1,0 +1,14 @@
+# Claude implementation pass
+
+Read ROADMAP.md first. The objective is supplier PPAP completion, not another quality management system. Work on a branch, run tests, review changes and report exact commit/test evidence. Do not claim untested capability. Use fabricated documents only in this public repository; never read or upload private material without explicit authorization. No company or customer names, private-derived fixtures, logs or mappings.
+
+## Required work, in order
+1. Run the prototype, inspect actual EZ FAIR and EZ CAD UI source and capture synthetic browser screenshots. Match shared palette, controls, compact ribbon, project browser, preview and status. Fix unusable workflows, not just appearance.
+2. Strengthen recognition: deterministic exact revision fingerprints independent of filled values when safe, label/merged-cell geometry and style cues, section/table header semantics, multilingual aliases, repeated fields, ambiguity grouping, revision diff, ranked near-match suggestions (never autoapply), configurable field taxonomy and persistent approved mapping versions. Add visual cell selection and workbook preview; JSON editor is only a bootstrap. Add independent synthetic fixtures for unseen templates, lookalike revisions, shifted cells, hidden/protected sheets and conflicting labels. Measure candidate recall and precision. Preserve a human approval gate.
+3. Fix export edge cases and qualify targeted OOXML writes using real Excel and synthetic macro-bearing fixtures; preserve every untouched ZIP payload, VBA bytes, formulas, merges, embedded objects, links and styles. Handle empty inline strings, signed/protected workbooks, calc state, row ordering, validation and unsupported content explicitly. Test original bytes unchanged. Do not silently repair.
+4. Implement persistent private projects and evidence extraction with immutable originals, provenance, source references and conflicts. Integrate a version-pinned EZ FAIR adapter after verifying its actual callable interface; do not modify its working baseline. Add reviewed cross-document facts and exception-based completion.
+5. Implement authenticated, scoped Perplexity-first MCP tools with typed proposals, dry-run, approved writes, validation and export. Verify corporate compatibility separately. Local deterministic fallback; no private data egress by default.
+6. Build linked PPAP document generation and statistical methods only after template recognition and export work end-to-end.
+
+## Acceptance
+Run Windows and Linux tests, browser end-to-end tests, independent fixture accuracy benchmarks and a real Excel open/save comparison. Provide actual synthetic screenshots, test receipts, limitations and next priorities. Never invent measurements, signatures, approvals or certifications. No placeholder buttons or simulated AI connectivity. Do not upload private documents to this repository. No production-ready claim until qualified.

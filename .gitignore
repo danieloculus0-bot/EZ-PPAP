@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.pytest_cache/
+*.pyc
+*.xlsx
+*.xlsm
+*.pdf
+*.docx
+*.sqlite*
+*.db
+.env
+local_*/
